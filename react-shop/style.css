@@ -1,0 +1,2 @@
+@import "tailwindcss";
+body{background:#faf6ee;color:#362b27}button,select{cursor:pointer;background:#392b25;color:white;border-radius:30px;padding:10px 16px}a:hover{text-decoration:underline}
