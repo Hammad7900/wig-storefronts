@@ -1,0 +1,26 @@
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.6 system-ui,sans-serif;background:#f3f5f1;color:#162f34}
+main{width:min(90%,800px);margin:7vh auto}
+header{display:flex;align-items:center;justify-content:space-between;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+h1{font-size:clamp(2rem,6vw,3.7rem);line-height:1.08;letter-spacing:-.045em;margin:42px 0 25px}
+h3{font-size:1.45rem;margin:0 0 18px}
+section{background:white;padding:clamp(16px,4vw,34px);border:1px solid #ccd8d2;border-radius:22px;box-shadow:0 15px 50px #14393108}
+label{display:block;font-weight:600;margin:14px 0}
+button,a,input,select,textarea{font:inherit;border-radius:12px;padding:11px 16px}
+button,a{display:inline-block;cursor:pointer;border:0;color:white;background:#15484d;text-decoration:none;margin:3px 5px 4px 0}
+button:hover,a:hover{background:#236a71}
+button[aria-pressed=true]{outline:3px solid #d18b4b;outline-offset:1px}
+button:disabled{opacity:.45;cursor:default}
+input,select,textarea{display:block;width:100%;border:1px solid #94ada7;margin:5px 0;color:inherit;background:#fafcfb}
+textarea{min-height:145px}
+output,.receipt{display:block;background:#e0f4eb;padding:19px;border-radius:13px;margin:19px 0;white-space:pre-line;overflow-wrap:anywhere}
+small,footer{display:block;margin:22px 0;font-size:14px}
+.grid,.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr));gap:12px}
+.grid article{padding:16px;background:#f5f4ee;border-radius:16px}
+.swatches button{width:45px;height:45px;background:#223351}
+.swatches button+button,[data-colour=Clay] .sample{background:#a95034}
+.sample{padding:12px 24px;background:#223351;color:white;border-radius:12px}
+canvas{background:#0e253e;width:100%;height:350px;border-radius:16px}
+.art{display:block;width:100%;height:120px;margin:auto}
+nav a{display:block;margin:10px 0}
+a:focus-visible,button:focus-visible{outline:3px solid #c56d1d;outline-offset:2px}
